@@ -1,0 +1,6 @@
+{
+  "name": "IELTS Ace",
+  "description": "A premium, full-stack AI-powered IELTS preparation web application designed to help students achieve Band 8.5 to 9 using predictive scoring, dynamic study roadmaps, AI speaking/writing evaluation, and realistic mock exam system.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
